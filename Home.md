@@ -1,1 +1,1 @@
-* [Card Game 기능]
+* [[Card Game 기능]]
